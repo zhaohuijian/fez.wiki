@@ -1,4 +1,5 @@
 # 整合Tinypng深度无损压缩图片
+> 本功能必须先申请 [TinyPNG Developer API Key](https://tinypng.com/developers) 才能使用。
 - 首先在`src/static/`目录下创建`tinypic`目录
 ```
 └── src
@@ -45,9 +46,10 @@ export default {
 > 压缩命令完成后`tinypic`目录默认不保存原图片，`images`中的图片目录结构和原先`tinypic`图片目录结构保持一致
 
 ## 高级配置
-keep
-Type: boolean
-Default: false
+#### keep
+
+Type: `boolean`<br>
+Default: `false`
 
 保存`tinypic`目录中源图片
 
@@ -59,8 +61,6 @@ export default {
   }
 }
 ```
-
-> 本功能必须先申请 [TinyPNG Developer API Key](https://tinypng.com/developers) 才能使用.
 
 ## 相关说明
 
