@@ -22,7 +22,7 @@ static
     └── lib
         └── rem.less
 ```
-以上rem.less内容为：
+以上`rem.less`内容为：
 ```
 /* rem.less */
 // REM 适配
@@ -90,7 +90,7 @@ export default {
    */
   useREM: {
     css: {
-      available: true, //启用 css 中的 px => rem 转换 【FEZ将自动转换less,sass中的px单位为rem单位】
+      available: true, //启用 css/less/sass/scss 中的 px => rem 转换
       /**
        * 配置参考：https://github.com/cuth/postcss-pxtorem
        */
