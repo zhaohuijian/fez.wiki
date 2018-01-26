@@ -1,5 +1,3 @@
-# 智能WebP图片解决方案
-
 ## 开始使用
 - 在项目`fez.config.js`中开启`useWebp`配置
 ```
