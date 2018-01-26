@@ -1,4 +1,3 @@
-# SVG高清图像解决方案
 FEZ使用[阿里IconFont](http://www.iconfont.cn/)平台推荐的`Symbol`方式在项目中使用SVG，这是一种全新的使用方式，是未来的主流，也是业界目前推荐的用法。`Symbol`具有如下特点：
 - 支持多色图标，不再受单色限制。
 - 通过一些技巧，支持像字体那样，通过font-size,color来调整样式。
