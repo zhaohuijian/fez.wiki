@@ -4,17 +4,17 @@
 ## 主要功能
 
 - 本地研发环境。
-- 使用ES5/ES6/ES7编写Javascript。
-- 使用CSS/Less/Sass/Stylus编写样式，支持同时使用。
-- 使用Autoprefixer添加CSS3的各种浏览器前缀。
-- 合并压缩JS/CSS/HTML/图片/字体等静态资源，优化页面性能。
+- 支持同时使用ES5/ES6/ES7编写Javascript。
+- 支持同时使用CSS/Less/Sass/Stylus编写样式。
+- 支持Autoprefixer自动添加CSS3的各种浏览器前缀。
+- 支持合并压缩JS/CSS/HTML/图片/字体等静态资源。
 - 支持Jade(pug)/handlebars模板引擎。
 - 支持Vue/React单文件组件形式的高级开发模式。
-- 所有静态资源添加Md5版本号。
-- 添加所有资源链接CDN地址。
-- SSH快速部署上线、部署静态资源。
-- Mock随机数据前后端分离并行开发。
-- 深度无损压缩PNG/JPG/JPEG图片解决方案。
+- 支持所有静态资源添加Md5版本号。
+- 支持添加所有资源链接CDN地址。
+- 支持SSH快速部署上线、部署静态资源。
+- 支持Mock随机数据前后端分离并行开发。
+- 支持深度无损压缩PNG/JPG/JPEG图片解决方案。
 - 智能SVG高清图片解决方案。
 - 智能WebP全站图片解决方案。
 - 智能Rem移动端开发等比缩放解决方案。
