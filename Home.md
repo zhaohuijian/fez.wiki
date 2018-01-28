@@ -3,7 +3,7 @@
 
 ## 主要功能
 
-- 本地研发环境。
+- 使用Nodejs构建本地研发环境。
 - 支持同时使用ES5/ES6/ES7编写Javascript，模块化组织JS代码。
 - 支持同时使用Css/Less/Sass/Stylus编写样式，模块化组织样式代码。
 - 支持Autoprefixer自动添加CSS3的各种浏览器前缀。
