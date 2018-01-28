@@ -4,8 +4,8 @@
 ## 主要功能
 
 - 本地研发环境。
-- 支持同时使用ES5/ES6/ES7编写Javascript。
-- 支持同时使用CSS/Less/Sass/Stylus编写样式。
+- 支持同时使用ES5/ES6/ES7编写Javascript，模块化组织JS代码。
+- 支持同时使用CSS/Less/Sass/Stylus编写样式，模块化组织样式代码。
 - 支持Autoprefixer自动添加CSS3的各种浏览器前缀。
 - 支持合并压缩JS/CSS/HTML/图片/字体等静态资源。
 - 支持Jade(pug)/handlebars模板引擎。
