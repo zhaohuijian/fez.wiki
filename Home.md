@@ -9,7 +9,7 @@
 - 支持Autoprefixer自动添加CSS3的各种浏览器前缀。
 - 支持合并压缩JS/CSS/HTML/图片/字体等静态资源。
 - 支持Jade(pug)/handlebars模板引擎。
-- 支持Vue/React单文件组件形式的高级开发模式。
+- 支持Vue/React等MVVM框架单文件组件形式的高级开发模式。
 - 支持所有静态资源自动添加Md5版本号。
 - 支持所有资源链接自动添加CDN地址。
 - 支持SSH快速部署上线、部署静态资源。
